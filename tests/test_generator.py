@@ -115,7 +115,7 @@ class TestCaptureBaselines:
 class TestAutoGenerateEvals:
     @patch("agentmodelctl.generator.call_model")
     def test_generates_evals(self, mock_call, agent, models, config, monkeypatch):
-        monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-test")
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "test-key-placeholder")
 
         # First call: generate test YAML, subsequent calls: capture baselines
         mock_call.side_effect = [
